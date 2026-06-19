@@ -1,16 +1,16 @@
-# React + Vite
+# Tarea 1 - React: Galería de Cartas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto es una aplicación web interactiva construida con React que renderiza una galería de cartas dinámicas. Fue desarrollado como parte de los fundamentos de componentes, props, renderizado condicional y manejo del estado.
 
-Currently, two official plugins are available:
+## Características implementadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+El proyecto cumple con los requerimientos base y añade mejoras de interfaz y experiencia de usuario (UX/UI):
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Renderizado Dinámico:** Iteración de arreglos de datos usando `.map()` asegurando la inyección de `keys` únicas.
+- **Paso de Props:** Desestructuración y transferencia de datos (nombre, tipo, poder, emoji) desde el componente padre hacia cada carta.
+- **Renderizado Condicional:** Evaluación lógica para mostrar el distintivo "⚡ LEGENDARIA" exclusivamente en cartas con poder superior a 80.
+- **Manejo de Eventos:** Uso de funciones flecha en atributos `onClick` para evitar ejecuciones automáticas y levantar un `alert` con los datos de la carta.
+- **Desafío Opcional (Estado):** Implementación del hook `useState` para crear un contador de "Likes" (❤️) individual y autónomo para cada carta.
+- **UI/UX Avanzada:** - Renderizado de un **Modal** superpuesto al hacer clic en "Ver carta" con efecto de desenfoque (`backdrop-filter`).
+  - Paleta de colores dinámica inyectada a través de estilos en línea que cambia según el "Tipo" de la carta (Fuego, Agua, Tierra, etc.).
+  - Efectos *hover* de escalado y sombreado para mejorar la interactividad visual.
